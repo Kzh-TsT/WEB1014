@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASM 2</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+<!-- ============================================================================= Thanh điều hướng (nav bar) ============================================================================= -->
+<!-- Sử dụng checkbox để toggle menu responsive -->
+   <nav class="top-navbar">
+    <ul class="top-nav-list">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contacts">Contact</a></li>
+    </ul>
+</nav>
+
+  <input type="checkbox" id="menu-toggle">
+
+  <!-- Nút mở và đóng menu -->
+  <label for="menu-toggle" class="menu-btn open">☰</label>
+  <label for="menu-toggle" class="menu-btn close">✖</label>
+
+    
+    <!-- Danh sách các liên kết navigation -->
+    <ul class="nav__list">
+  <li class="nav__item">
+    <a href="#features" class="nav__link">Features</a>
+  </li>
+
+  <li class="nav__item">
+    <a href="#about" class="nav__link">About</a>
+  </li>
+
+  <li class="nav__item">
+    <a href="#products" class="nav__link">Products</a>
+  </li>
+
+  <li class="nav__item">
+    <a href="#services" class="nav__link">Services</a>
+  </li>
+
+  <li class="nav__item">
+    <a href="#contacts" class="nav__link">Contact</a>
+  </li>
+</ul>
+
+<!-- ============================================================================= Trang chủ (Header) ============================================================================= -->
+<!-- Phần header với background image và tiêu đề chính -->
+
+<div class="header">
+  <h2>
+    Các ngành trọng điểm
+</h2>
+  <h1>Đại học quốc gia trường đại học Bách Khoa TPHCM</h1>
+  <a href="#about" class="btn">Khám phá</a>
+</div>
+
+<!-- ============================================================================= Features Section ============================================================================= -->
+<!-- Các tính năng nổi bật, sử dụng grid layout -->
+
+    <div id="features">
+
+    <div class="feature_item">
+        <h4 class="feature_title">HCMUT</h4>
+        <p class="feature_text">
+            Bạn có biết HCMUT là viết tắt cho cụm Ho Chi Minh University of Technology không?
+        </p>
+    </div>
+
+    <div class="feature_item">
+        <h4 class="feature_title">Chất lượng đào tạo</h4>
+        <p class="feature_text">
+           Chương trình đào tạo được xây dựng theo chuẩn quốc tế, 
+            kết hợp chặt chẽ giữa lý thuyết và thực hành.
+        </p>
+    </div>
+
+    <div class="feature_item">
+        <h4 class="feature_title">Học bổng</h4>
+        <p class="feature_text">
+            Nhiều học bổng giá trị dành cho sinh viên xuất sắc
+            và sinh viên vượt khó.
+
+        </p>
+    </div>
+
+    <div class="feature_item">
+        <h4 class="feature_title">Cơ hội du học</h4>
+        <p class="feature_text">
+            Sinh viên có cơ hội tham gia các chương trình trao đổi và du học tại nhiều trường đại học uy tín trên thế giới.
+        </p>
+    </div>
+
+</div>
+
+<!-- ============================================================================= About Section ============================================================================= -->
+<!-- Phần giới thiệu về trường, sử dụng grid 2 cột: hình ảnh và nội dung -->
+
+<div id="about">
+  <div class="about-left">
+    <img
+      src="https://vcdn1-vnexpress.vnecdn.net/2025/02/26/hinh-truong-1740532182-1740532-9796-3852-1740532491.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=AOw02snS9X6crcGAi-ldQQ"
+      width="100%"
+      alt="About us"
+    />
+  </div>
+
+  <div class="about-right">
+    <div class="about-content">
+      <h3 class="heading-first">47 ngành đào tạo</h3>
+      <h3 class="heading-second">7 ngành tiêu biểu</h3>
+
+      <p class="about-text">
+         Trường đại học Bách Khoa TPHCM đào tạo tổng cộng 47 ngành và trong đó có 7 ngành tiêu biểu bao gồm:
+      </p>
+
+      <p class="about-text">
+        - Khoa học Máy tính: Khoa học Máy tính, Công nghệ Dữ liệu, Trí tuệ Nhân tạo, An ninh Hệ thống và Mạng.<br>
+        - Kỹ thuật Máy tính: Kỹ thuật Máy tính, Internet Vạn Vật (IoT), Thiết kế Vi mạch.<br>
+        - Cơ khí: Kỹ thuật Cơ khí, Cơ Điện tử, Thiết kế khuôn.<br>
+        - Ô tô: Kỹ thuật Ô tô.<br>
+        - Vật liệu: Kỹ thuật Vật liệu công nghệ cao.<br>
+        - Logistics: Logistics và Hệ thống công nghiệp.<br>
+        - Vật lý Kỹ thuật: Kỹ thuật Y sinh.<br> 
+      </p>
+
+      <a href="#features" class="btn">Tìm hiểu thêm</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================================= Products Section ============================================================================= -->
+<!-- Phần chương trình đào tạo, sử dụng grid 3 cột với mô tả và hình ảnh -->
+
+<div id="products">
+  <div class="product_item">
+    <h3 class="heading-first">Khám phá</h3>
+    <h2 class="heading_second heading-second--white">
+      Chương trình đào tạo
+    </h2>
+    <p class="products__text">
+        Trường Đại học Bách Khoa TPHCM cung cấp các chương trình đào tạo
+        kỹ thuật – công nghệ chất lượng cao, đáp ứng nhu cầu xã hội.
+
+    </p>
+
+    <a href="#all-programs" class="btn">Xem tất cả ngành</a>
+  </div>
+
+  <div class="product_item">
+    <img src="https://scontent.fsgn12-1.fna.fbcdn.net/v/t39.30808-6/304696591_615318600201965_9045065175325473527_n.png?_nc_cat=104&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=c-gmEqps8M4Q7kNvwFGyM_Q&_nc_oc=AdnYVZE50hOzs64tDt0eJXcEY7MX4IZ2Fk7hlpiUCLgVGLXj43XDjnhw3kx4PJvnoVI&_nc_zt=23&_nc_ht=scontent.fsgn12-1.fna&_nc_gid=M86FzXtEMeA9vj0kVdCdGQ&oh=00_Afv6FwQAmzlrZbvK2v1b8Eg18Z-HAV7MOJdflwciaaZh4g&oe=698BF397" width="80%" alt="Hình ảnh sản phẩm"><br>
+    <h5 class="product-item__title">Khoa học máy tính</h5>
+    <p class="product-item__price"><span>Công nghệ thông tin & Trí tuệ nhân tạo
+</span></p>
+  </div>
+
+  <div class="product_item">
+    <img src="https://scontent.fsgn6-1.fna.fbcdn.net/v/t39.30808-6/305808093_455203579957678_6043709438168790103_n.png?_nc_cat=107&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=1ZBO56noR6AQ7kNvwFX47io&_nc_oc=Adk6D--1mpRiaVMnH1RdEfniaGxtQpuyapAnUlc0ejlouodzQwcUs335rrSvLGdzfnI&_nc_zt=23&_nc_ht=scontent.fsgn6-1.fna&_nc_gid=vxowkT8IJrDK_4ne3als0Q&oh=00_Afv1LP_oAtimh1YlyCMnbb6wkEcuyKr_ILypfiqnVBFchw&oe=698BFDBF" width="80%" alt="Hình ảnh sản phẩm"><br>
+    <h5 class="product-item__title">KỸ THUẬT ĐIỆN – ĐIỆN TỬ</h5>
+    <p class="product-item__price"><span>Hệ thống nhúng & tự động hóa</span></p>
+  </div>
+</div>
+
+<!-- ============================================================================= Services Section ============================================================================= -->
+<!-- Dịch vụ dành cho sinh viên, sử dụng grid layout -->
+
+<div id="services">
+
+  <h3 class="heading-first" style="text-align:center">Services</h3>
+  <h2 class="heading_services" style="text-align:center; margin-bottom:60px">
+    Dịch vụ dành cho sinh viên
+  </h2>
+
+  <div class="service-list">
+
+    <div class="service-item">
+      <h4>🎓 Tư vấn tuyển sinh</h4>
+      <p>
+        Hỗ trợ thông tin ngành học, phương thức xét tuyển,
+        học bổng và định hướng nghề nghiệp cho thí sinh.
+      </p>
+    </div>
+
+    <div class="service-item">
+      <h4>🤝 Hỗ trợ sinh viên</h4>
+      <p>
+        Dịch vụ hỗ trợ học tập, đời sống, ký túc xá
+        và tư vấn tâm lý cho sinh viên.
+      </p>
+    </div>
+
+    <div class="service-item">
+      <h4>🏢 Việc làm & doanh nghiệp</h4>
+      <p>
+        Kết nối sinh viên với doanh nghiệp,
+        chương trình thực tập và ngày hội việc làm.
+      </p>
+    </div>
+
+    <div class="service-item">
+      <h4>🌍 Du học & trao đổi</h4>
+      <p>
+        Chương trình trao đổi sinh viên, chuyển tiếp quốc tế
+        với các trường đối tác uy tín.
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<!-- ============================================================================= All Programs Section ============================================================================= -->
+<!-- Danh sách 47 ngành đào tạo, sử dụng accordion (details/summary) để mở/rút gọn -->
+
+<div id="all-programs" style="background:#f5f7f8; padding:100px 10%;">
+  
+  <h2 class="heading-second" style="text-align:center; margin-bottom:60px">
+    47 NGÀNH ĐÀO TẠO – ĐẠI HỌC BÁCH KHOA TPHCM
+  </h2>
+
+  <div class="program-groups">
+
+    <!-- Nhóm A: Chương trình tiêu chuẩn -->
+    <details class="program-group">
+      <summary class="program-group-title">A. CHƯƠNG TRÌNH TIÊU CHUẨN</summary>
+      <div class="program-list">
+
+        <div class="program-item">
+          <h4>106 – Khoa học Máy tính</h4>
+          <p>
+            Chuyên ngành: Khoa học Máy tính, Công nghệ Dữ liệu, 
+            Trí tuệ Nhân tạo, An ninh Hệ thống & Mạng, Công nghệ Phần mềm
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 240</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>107 – Kỹ thuật Máy tính</h4>
+          <p>
+            Chuyên ngành: Kỹ thuật Máy tính, IoT, 
+            Hệ thống Tính toán Nâng cao, Thiết kế Vi mạch
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 100</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>108 – Điện – Điện tử – Tự động hoá</h4>
+          <p>
+            Nhóm ngành: Kỹ thuật Điện, Điện tử – Viễn thông, 
+            Điều khiển & Tự động hóa, Thiết kế Vi mạch
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 670</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>109 Kỹ thuật Cơ khí</h4>
+          <p>
+            Chuyên ngành: Kỹ thuật Cơ khí; Thiết kế khuôn; Kỹ thuật Chế tạo; Kỹ thuật Thiết kế
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 300</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>110 – Kỹ thuật Cơ Điện tử</h4>
+          <p>
+            Chuyên ngành: Kỹ thuật Cơ Điện tử, Kỹ thuật Robot
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 105</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>112 – Dệt – May</h4>
+          <p>
+            Chuyên ngành: Công nghệ Dệt, Công nghệ May – Thời trang,
+            Kỹ thuật Dệt, Công nghệ Sợi dệt
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 90</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>114 – Hóa – Thực phẩm – Sinh học</h4>
+          <p>
+            Chuyên ngành: Công nghệ Thực phẩm, Công nghệ Sinh học,
+            Kỹ thuật Hóa học, Công nghệ Hóa dược, Công nghệ Mỹ phẩm
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 330</p>
+          <p><strong>Tổ hợp:</strong> Toán, Hoá, {Sinh, Lý, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>115 – Xây dựng & Quản lý Dự án Xây dựng</h4>
+          <p>
+            Chuyên ngành: Xây dựng Dân dụng – Công nghiệp,
+            Giao thông, Thủy, Biển, Cơ sở Hạ tầng, Trắc địa – Bản đồ
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 470</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>117 – Kiến trúc</h4>
+          <p>
+            Chuyên ngành: Kiến trúc, Kiến trúc Cảnh quan
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 90</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Anh, Công nghệ} / Toán, Văn</p>
+        </div>
+
+        <div class="program-item">
+          <h4>120 – Dầu khí – Địa chất</h4>
+          <p>
+            Nhóm ngành: Kỹ thuật Dầu khí, Kỹ thuật Địa chất
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 90</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>123 – Quản lý Công nghiệp</h4>
+          <p>
+            Chuyên ngành: Quản lý Công nghiệp,
+            Quản lý Chuỗi Cung ứng & Vận hành
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 80</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>125 – Tài nguyên & Môi trường</h4>
+          <p>
+            Chuyên ngành: Quản lý Tài nguyên & Môi trường,
+            Kỹ thuật Môi trường
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 120</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>128 – Logistics & Hệ thống Công nghiệp</h4>
+          <p>
+            Nhóm ngành: Logistics & Quản lý Chuỗi Cung ứng,
+            Kỹ thuật Hệ thống Công nghiệp
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 70</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>129 – Kỹ thuật Vật liệu</h4>
+          <p>
+            Chuyên ngành: Vật liệu Kim loại, Polyme,
+            Silicat, Vật liệu Năng lượng
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 180</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>137 – Vật lý Kỹ thuật</h4>
+          <p>
+            Chuyên ngành: Kỹ thuật Y sinh,
+            Vật lý Tính toán, Vật lý Kỹ thuật
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 50</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Sinh, Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+      </div>
+    </details>
+
+    <!-- Nhóm B: Chương trình chất lượng cao -->
+    <details class="program-group">
+      <summary class="program-group-title">B. CHƯƠNG TRÌNH CHẤT LƯỢNG CAO</summary>
+      <div class="program-list">
+
+        <div class="program-item">
+          <h4>258 – Thiết kế Vi mạch (Ngành mới)</h4>
+          <p>
+            Chuyên ngành: Thiết kế Vi mạch
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 40</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>257 – Năng lượng Tái tạo (Ngành mới)</h4>
+          <p>
+            Chuyên ngành của ngành Kỹ thuật Điện
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 40</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>209 – Kỹ thuật Cơ khí</h4>
+          <p>
+            Chuyên ngành: Kỹ thuật Cơ khí, Thiết kế khuôn,
+            Kỹ thuật Chế tạo, Kỹ thuật Thiết kế
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 50</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>210 – Kỹ thuật Cơ Điện tử</h4>
+          <p>
+            Chuyên ngành: Kỹ thuật Cơ Điện tử
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 50</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>211 – Kỹ thuật Robot</h4>
+          <p>
+            Chuyên ngành của ngành Kỹ thuật Cơ Điện tử
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 50</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>214 – Kỹ thuật Hóa học</h4>
+          <p>
+            Chuyên ngành: Kỹ thuật Hóa học, Công nghệ Hóa dược,
+            Công nghệ Mỹ phẩm
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 150</p>
+          <p><strong>Tổ hợp:</strong> Toán, Hoá, {Sinh, Lý, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>218 – Công nghệ Sinh học</h4>
+          <p>
+            Chuyên ngành: Công nghệ Sinh học
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 40</p>
+          <p><strong>Tổ hợp:</strong> Toán, Sinh, {Hoá, Lý, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>254 – Công nghệ Sinh học số (Ngành mới)</h4>
+          <p>
+            Chuyên ngành của ngành Công nghệ Sinh học
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 40</p>
+          <p><strong>Tổ hợp:</strong> Toán, Sinh, {Hoá, Lý, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>219 – Công nghệ Thực phẩm</h4>
+          <p>
+            Chuyên ngành: Công nghệ Thực phẩm
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 40</p>
+          <p><strong>Tổ hợp:</strong> Toán, Hoá, {Sinh, Lý, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>215 – Quản lý Dự án Xây dựng & Kỹ thuật Xây dựng</h4>
+          <p>
+            Chuyên ngành: Kỹ thuật Xây dựng,
+            Quản lý Dự án Xây dựng,
+            Kỹ thuật Xây dựng Công trình Giao thông
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 120</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>217 – Kiến trúc Cảnh quan</h4>
+          <p>
+            Chuyên ngành của ngành Kiến trúc
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 45</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Anh, Công nghệ} / Toán, Văn</p>
+        </div>
+
+        <div class="program-item">
+          <h4>220 – Kỹ thuật Dầu khí</h4>
+          <p>
+            Chuyên ngành: Kỹ thuật Dầu khí
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 55</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>223 – Quản lý Công nghiệp</h4>
+          <p>
+            Chuyên ngành: Quản lý Công nghiệp,
+            Quản lý Chuỗi Cung ứng & Vận hành
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 90</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>253 – Kinh doanh số (Ngành mới)</h4>
+          <p>
+            Chuyên ngành của ngành Quản trị Kinh doanh
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 40</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>225 – Tài nguyên & Môi trường</h4>
+          <p>
+            Nhóm ngành: Quản lý Tài nguyên & Môi trường,
+            Kỹ thuật Môi trường
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 60</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>255 – Kinh tế Tuần hoàn (Ngành mới)</h4>
+          <p>
+            Chuyên ngành của ngành Kinh tế Tài nguyên Thiên nhiên
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 40</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>228 – Logistics & Hệ thống Công nghiệp</h4>
+          <p>
+            Nhóm ngành: Logistics & Quản lý Chuỗi Cung ứng,
+            Kỹ thuật Hệ thống Công nghiệp
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 60</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>229 – Kỹ thuật Vật liệu</h4>
+          <p>
+            Chuyên ngành: Kỹ thuật Vật liệu
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 40</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>237 – Kỹ thuật Y sinh</h4>
+          <p>
+            Chuyên ngành của ngành Vật lý Kỹ thuật
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 30</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Sinh, Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>242 – Kỹ thuật Ô tô</h4>
+          <p>
+            Chuyên ngành: Kỹ thuật Ô tô
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 50</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>245 – Kỹ thuật Hàng không</h4>
+          <p>
+            Chuyên ngành: Kỹ thuật Hàng không
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 40</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+      </div>
+    </details>
+
+    <!-- Nhóm D: Chương trình định hướng Nhật Bản -->
+    <details class="program-group">
+      <summary class="program-group-title">D. CHƯƠNG TRÌNH ĐỊNH HƯỚNG NHẬT BẢN</summary>
+      <div class="program-list">
+
+        <div class="program-item">
+          <h4>266 – Khoa học Máy tính</h4>
+          <p>
+            Chuyên ngành: Khoa học Máy tính, Công nghệ Dữ liệu & Dữ liệu lớn,
+            An ninh Hệ thống & Mạng, Trí tuệ Nhân tạo, Công nghệ Phần mềm
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 40</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>268 – Cơ Kỹ thuật</h4>
+          <p>
+            Ngành đào tạo kỹ sư cơ học ứng dụng và kỹ thuật kết cấu
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 30</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+      </div>
+    </details>
+
+    <!-- Nhóm E1: Chương trình chuyển tiếp quốc tế -->
+    <details class="program-group">
+      <summary class="program-group-title">E1. CHƯƠNG TRÌNH CHUYỂN TIẾP QUỐC TẾ (ÚC, MỸ, NEW ZEALAND)</summary>
+      <div class="program-list">
+
+        <div class="program-item">
+          <h4>306 – Khoa học Máy tính | Úc, New Zealand, Mỹ</h4>
+          <p><strong>Chỉ tiêu:</strong> 20</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>307 – Kỹ thuật Máy tính | Úc, New Zealand</h4>
+          <p><strong>Chỉ tiêu:</strong> 10</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>308 – Kỹ thuật Điện – Điện tử | Úc, Hàn Quốc</h4>
+          <p><strong>Chỉ tiêu:</strong> 20</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>309 – Kỹ thuật Cơ khí | Mỹ, Úc</h4>
+          <p><strong>Chỉ tiêu:</strong> 10</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>310 – Kỹ thuật Cơ Điện tử | Mỹ, Úc</h4>
+          <p><strong>Chỉ tiêu:</strong> 10</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>314 – Kỹ thuật Hóa học | Úc</h4>
+          <p><strong>Chỉ tiêu:</strong> 30</p>
+          <p><strong>Tổ hợp:</strong> Toán, Hoá, {Sinh, Lý, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>315 – Kỹ thuật Xây dựng | Úc</h4>
+          <p><strong>Chỉ tiêu:</strong> 10</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>319 – Công nghệ Thực phẩm | New Zealand</h4>
+          <p><strong>Chỉ tiêu:</strong> 10</p>
+          <p><strong>Tổ hợp:</strong> Toán, Hoá, {Sinh, Lý, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>323 – Quản lý Công nghiệp | Úc</h4>
+          <p><strong>Chỉ tiêu:</strong> 10</p>
+          <p><strong>Tổ hợp:</strong> Toán, Anh, {Văn, Hoá, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>325 – Kỹ thuật Môi trường & Quản lý Tài nguyên | Úc</h4>
+          <p><strong>Chỉ tiêu:</strong> 5</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>342 – Kỹ thuật Ô tô | Úc</h4>
+          <p><strong>Chỉ tiêu:</strong> 5</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>345 – Kỹ thuật Hàng không | Úc</h4>
+          <p><strong>Chỉ tiêu:</strong> 5</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+      </div>
+    </details>
+
+    <!-- Nhóm E2: Chương trình liên kết cử nhân kỹ thuật quốc tế -->
+    <details class="program-group">
+      <summary class="program-group-title">E2. CHƯƠNG TRÌNH LIÊN KẾT CỬ NHÂN KỸ THUẬT QUỐC TẾ</summary>
+      <div class="program-list">
+
+        <div class="program-item">
+          <h4>406 – Trí tuệ Nhân tạo | ĐH Công nghệ Sydney (Úc)</h4>
+          <p>
+            Chuyên ngành của ngành Khoa học Máy tính
+          </p>
+          <p><strong>Chỉ tiêu:</strong> 100</p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+        <div class="program-item">
+          <h4>416 – Công nghệ Thông tin | ĐH Công nghệ Sydney (Úc)</h4>
+          <p>
+            Chuyên ngành của ngành Khoa học Máy tính
+          </p>
+          <p><strong>Tổ hợp:</strong> Toán, Lý, {Hoá, Anh, Tin, Công nghệ}</p>
+        </div>
+
+      </div>
+    </details>
+
+  </div>
+
+</div>
+
+<section id="full-program-table" style="padding:80px 10%; background:#fff;">
+
+    <h2 class="heading-second" style="text-align:center; margin-bottom:40px;">
+        Bảng thống kê 47 ngành đào tạo – Đại học Bách Khoa TPHCM
+    </h2>
+
+    <table class="bk-table">
+        <thead>
+            <tr>
+                <th>Mã ngành</th>
+                <th>Tên ngành</th>
+                <th>Chỉ tiêu</th>
+                <th>Tổ hợp xét tuyển</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <!-- KHỐI A - CHƯƠNG TRÌNH TIÊU CHUẨN -->
+            <tr><td>106</td><td>Khoa học Máy tính</td><td>240</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>107</td><td>Kỹ thuật Máy tính</td><td>100</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>108</td><td>Điện – Điện tử – Tự động hoá</td><td>670</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>109</td><td>Kỹ thuật Cơ khí</td><td>300</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>110</td><td>Kỹ thuật Cơ Điện tử</td><td>105</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>112</td><td>Dệt – May</td><td>90</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>114</td><td>Hóa – Thực phẩm – Sinh học</td><td>330</td><td>Toán – Hoá – {Sinh, Lý, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>115</td><td>Xây dựng & Quản lý Dự án</td><td>470</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>117</td><td>Kiến trúc</td><td>90</td><td>Toán – Lý – {Anh, Công nghệ} / Toán – Văn</td></tr>
+            <tr><td>120</td><td>Dầu khí – Địa chất</td><td>90</td><td>Toán – Lý – {Hoá, Anh, Công nghệ}</td></tr>
+            <tr><td>123</td><td>Quản lý Công nghiệp</td><td>80</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>125</td><td>Tài nguyên & Môi trường</td><td>120</td><td>Toán – Lý – {Hoá, Anh, Công nghệ}</td></tr>
+            <tr><td>128</td><td>Logistics & Hệ thống Công nghiệp</td><td>70</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>129</td><td>Kỹ thuật Vật liệu</td><td>180</td><td>Toán – Lý – {Hoá, Anh, Công nghệ}</td></tr>
+            <tr><td>137</td><td>Vật lý Kỹ thuật</td><td>50</td><td>Toán – Lý – {Sinh, Hoá, Anh, Tin, Công nghệ}</td></tr>
+
+            <!-- KHỐI B - CHƯƠNG TRÌNH CHẤT LƯỢNG CAO -->
+            <tr><td>258</td><td>Thiết kế Vi mạch</td><td>40</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>257</td><td>Năng lượng Tái tạo</td><td>40</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>209</td><td>Kỹ thuật Cơ khí (CLC)</td><td>50</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>210</td><td>Kỹ thuật Cơ Điện tử (CLC)</td><td>50</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>211</td><td>Kỹ thuật Robot</td><td>50</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>214</td><td>Kỹ thuật Hóa học (CLC)</td><td>150</td><td>Toán – Hoá – {Sinh, Lý, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>218</td><td>Công nghệ Sinh học (CLC)</td><td>40</td><td>Toán – Sinh – {Hoá, Lý, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>254</td><td>Công nghệ Sinh học số</td><td>40</td><td>Toán – Sinh – {Hoá, Lý, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>219</td><td>Công nghệ Thực phẩm (CLC)</td><td>40</td><td>Toán – Hoá – {Sinh, Lý, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>215</td><td>Quản lý Dự án & Xây dựng (CLC)</td><td>120</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>217</td><td>Kiến trúc Cảnh quan</td><td>45</td><td>Toán – Lý – {Anh, Công nghệ} / Toán – Văn</td></tr>
+            <tr><td>220</td><td>Kỹ thuật Dầu khí (CLC)</td><td>55</td><td>Toán – Lý – {Hoá, Anh, Công nghệ}</td></tr>
+            <tr><td>223</td><td>Quản lý Công nghiệp (CLC)</td><td>90</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>253</td><td>Kinh doanh số</td><td>40</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>225</td><td>Tài nguyên & Môi trường (CLC)</td><td>60</td><td>Toán – Lý – {Hoá, Anh, Công nghệ}</td></tr>
+            <tr><td>255</td><td>Kinh tế Tuần hoàn</td><td>40</td><td>Toán – Lý – {Hoá, Anh, Công nghệ}</td></tr>
+            <tr><td>228</td><td>Logistics & Hệ thống CN (CLC)</td><td>60</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>229</td><td>Kỹ thuật Vật liệu (CLC)</td><td>40</td><td>Toán – Lý – {Hoá, Anh, Công nghệ}</td></tr>
+            <tr><td>237</td><td>Kỹ thuật Y sinh (CLC)</td><td>30</td><td>Toán – Lý – {Sinh, Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>242</td><td>Kỹ thuật Ô tô (CLC)</td><td>50</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>245</td><td>Kỹ thuật Hàng không</td><td>40</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+
+            <!-- KHỐI D – ĐỊNH HƯỚNG NHẬT BẢN -->
+            <tr><td>266</td><td>Khoa học Máy tính – Nhật Bản</td><td>40</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>268</td><td>Cơ Kỹ thuật – Nhật Bản</td><td>30</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+
+            <!-- KHỐI E1 – CHUYỂN TIẾP QUỐC TẾ -->
+            <tr><td>306</td><td>Khoa học Máy tính | Úc, NZ, Mỹ</td><td>20</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>307</td><td>Kỹ thuật Máy tính | Úc, NZ</td><td>10</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>308</td><td>Kỹ thuật Điện – Điện tử | Úc, Hàn</td><td>20</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>309</td><td>Kỹ thuật Cơ khí | Mỹ, Úc</td><td>10</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>310</td><td>Kỹ thuật Cơ Điện tử | Mỹ, Úc</td><td>10</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>314</td><td>Kỹ thuật Hóa học | Úc</td><td>30</td><td>Toán – Hoá – {Sinh, Lý, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>315</td><td>Kỹ thuật Xây dựng | Úc</td><td>10</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>319</td><td>Công nghệ Thực phẩm | New Zealand</td><td>10</td><td>Toán – Hoá – {Sinh, Lý, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>323</td><td>Quản lý Công nghiệp | Úc</td><td>10</td><td>Toán – Anh – {Văn, Hoá, Tin, Công nghệ}</td></tr>
+            <tr><td>325</td><td>Môi trường & Tài nguyên | Úc</td><td>5</td><td>Toán – Lý – {Hoá, Anh, Công nghệ}</td></tr>
+            <tr><td>342</td><td>Kỹ thuật Ô tô | Úc</td><td>5</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>345</td><td>Kỹ thuật Hàng không | Úc</td><td>5</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+
+            <!-- KHỐI E2 – LIÊN KẾT QUỐC TẾ -->
+            <tr><td>406</td><td>Trí tuệ Nhân tạo | UTS (Úc)</td><td>100</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+            <tr><td>416</td><td>Công nghệ Thông tin | UTS (Úc)</td><td>—</td><td>Toán – Lý – {Hoá, Anh, Tin, Công nghệ}</td></tr>
+
+        </tbody>
+    </table>
+</section>
+
+
+
+
+<!-- ============================================================================= Contact Form Section ============================================================================= -->
+<!-- Phần liên hệ với form và bản đồ Google Maps -->
+
+<section id="contacts" class="contact-section">
+  <div class="contact-wrap">
+
+    <!-- Box thông tin liên hệ -->
+    <div class="contact-card">
+      <div class="contact-info">
+        <div class="info-item">
+          <h4>ĐỊA CHỈ</h4>
+          <p>
+            268 Đ. Lý Thường Kiệt<br>
+            Phường 14, Quận 10<br>
+            TP. Hồ Chí Minh
+          </p>
+        </div>
+
+        <div class="info-item">
+          <h4>EMAIL</h4>
+          <p>info@hcmut.edu.vn</p>
+        </div>
+
+        <div class="info-item">
+          <h4>ĐIỆN THOẠI</h4>
+          <p>028 3864 7256</p>
+        </div>
+      </div>
+
+      <div class="contact-form-box">
+        <h3 class="contact-title">Liên hệ với chúng tôi</h3>
+
+        <form class="contact-form">
+          <input type="text" placeholder="HỌ VÀ TÊN">
+          <input type="email" placeholder="EMAIL">
+          <textarea placeholder="TIN NHẮN"></textarea>
+          <button type="submit" class="btn">Gửi</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Bản đồ Google Maps -->
+    <div class="map-card">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.511579596331!2d106.65532151150053!3d10.772074989332161!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752ec3c161a3fb%3A0xef77cd47a1cc691e!2sHCMC%20University%20of%20Technology%20(HCMUT)!5e0!3m2!1sen!2s!4v1770091662760!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        loading="lazy">
+      </iframe>
+    </div>
+
+  </div>
+</section>
+
+</div>
+
+<!-- Checkbox toggle -->
+<input type="checkbox" id="chat-toggle" hidden>
+
+<!-- Nút chat -->
+<label for="chat-toggle" class="chat-button">💬</label>
+
+<!-- Chat box -->
+<div class="chat-box">
+    <div class="chat-header">
+        Hỗ trợ trực tuyến
+        <label for="chat-toggle" class="close-chat">✖</label>
+    </div>
+
+    <div class="chat-content">
+        <div class="bot-msg">Xin chào! Tôi có thể giúp gì cho bạn?</div>
+    </div>
+
+    <div class="chat-input-area">
+        <input type="text" placeholder="Nhập tin nhắn...">
+        <button>Gửi</button>
+    </div>
+</div>
+<!-- ============================================================================= Social Media Section ============================================================================= -->
+
+
+<section class="social-connect">
+    <h2>Kết nối với chúng tôi</h2>
+    <div class="social-icons">
+        <a href="https://www.facebook.com/truongdhbachkhoa/?locale=vi_VN" target="_blank" class="facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.tiktok.com/@truongdhbachkhoa" target="_blank" class="tiktok"><i class="fab fa-tiktok"></i></a>
+        <a href="https://www.youtube.com/@truongdhbachkhoa" target="_blank" class="youtube"><i class="fab fa-youtube"></i></a>
+    </div>
+</section>
+
+
+
+<!-- ============================================================================= Footer Section ============================================================================= -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-col">
+      <h3>Trường Đại học Bách Khoa</h3>
+      <p>ĐHQG TP.HCM — đào tạo kỹ sư chất lượng cao, nghiên cứu hàng đầu Việt Nam.</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Liên hệ</h3>
+      <p>📍 268 Lý Thường Kiệt, Q.10, TPHCM</p>
+      <p>📞 (028) 3864 7256</p>
+      <p>📧 info@hcmut.edu.vn</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Liên kết nhanh</h3>
+      <a href="#about">Giới thiệu</a><br>
+      <a href="#products">Đào tạo</a><br>
+      <a href="#all-programs">Nghiên cứu</a><br>
+      <a href="#contacts">Liên hệ</a>
+    </div>
+
+  </div>
+
+  <p class="footer-bottom">© 2025 HCMUT. All Rights Reserved.</p>
+</footer>
+
+
+
+</body>
+</html>
